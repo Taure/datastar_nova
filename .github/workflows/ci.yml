@@ -7,13 +7,13 @@ on:
 
 jobs:
   ci:
-    uses: Taure/erlang-ci/.github/workflows/ci.yml@v2.5.1
+    uses: Taure/erlang-ci/.github/workflows/ci.yml@v2.13.1
     permissions:
       contents: write
       pull-requests: write
     secrets: inherit
     with:
-      otp-version: '28'
+      otp-version: '29.2.1'
       rebar3-version: '3.27.0'
       enable-ex-doc: true
       enable-audit: false
