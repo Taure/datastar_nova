@@ -37,6 +37,9 @@ add_todo(Req0) ->
                                  #{selector => ~"#list", mode => append}),
         datastar:patch_signals(#{~"input" => ~""})
     ]}.
+
+render_todo(#{title := Title}) ->
+    [~"<li>", Title, ~"</li>"].
 ```
 
 Variants:

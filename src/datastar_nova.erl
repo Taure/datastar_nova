@@ -78,7 +78,7 @@ its event, and the browser receives every line break as `\n`.
 -doc """
 Register the `datastar` return tag with Nova's handler registry.
 
-Called automatically from `datastar_nova_app:start/2`. Exposed so
+Called automatically when the `datastar_nova` application starts. Exposed so
 applications that don't include `datastar_nova` in their release can
 still call it explicitly.
 """.
