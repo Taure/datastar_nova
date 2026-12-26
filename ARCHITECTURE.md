@@ -115,7 +115,7 @@ add_todo(Req0) ->
 
 ### The upgrade path Nova already supports
 
-`nova_handler:execute/2` for `init/2`-style controllers:
+[`nova_handler:execute/2`](https://github.com/novaframework/nova/blob/master/src/nova_handler.erl) for `init/2`-style controllers:
 
 ```erlang
 try Handler:init(Req, Arguments) of
