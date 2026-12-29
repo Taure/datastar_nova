@@ -30,6 +30,16 @@ the controller and by the caller of `datastar_nova:publish/2`, so a
 
 -define(PING_MS, 25000).
 
+-doc """
+Nova return handler for `{datastar_stream, ...}` controller returns.
+
+`{datastar_stream, Channel}` starts a stream with no initial events;
+`{datastar_stream, Channel, InitEvents}` writes `InitEvents` first. Sends the
+SSE headers with status 200, joins `nova_pubsub` on `Channel`, and holds the
+connection open, forwarding every published frame (plus a `: ping` keepalive
+comment after 25 s idle) until the client disconnects. The Nova-supplied
+`Callback` is unused.
+""".
 -spec handle(Return, function(), Req) -> {ok, Req} when
     Return ::
         {datastar_stream, atom()}
